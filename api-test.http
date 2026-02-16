@@ -1,0 +1,19 @@
+
+### GET request to example server
+GET localhost:8090/payment/2d4e1fc7-4654-4daf-b772-c5312e6bcd90
+
+
+###
+POST localhost:8090/payment
+Content-Type: application/json
+
+{
+  "card_number": "12345678901234",
+  "currency": "USD",
+  "cvv": "313",
+  "amount": 10,
+  "expiry_month": 1,
+  "expiry_year": 2028
+}
+
+###
